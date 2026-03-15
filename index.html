@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SAGANET | Líderes en Redes y Telecomunicaciones</title>
+    <title>SAGANET | Conectividad de Alta Tecnología</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
@@ -11,143 +11,141 @@
         .text-azul-rey { color: #0041C2; }
         .border-azul-rey { border-color: #0041C2; }
         html { scroll-behavior: smooth; }
-        .gradient-identidad { background: linear-gradient(135deg, #0041C2 0%, #002b80 100%); }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,65,194,0.2); }
     </style>
 </head>
 <body class="bg-white text-gray-900 font-sans">
 
-    <nav class="p-5 flex justify-between items-center bg-black text-white sticky top-0 z-50 shadow-xl">
-        <h1 class="text-3xl font-black tracking-tighter text-white uppercase italic">SAGA<span class="text-azul-rey">NET</span></h1>
-        <div class="hidden md:block space-x-6 font-bold text-sm tracking-widest">
-            <a href="#inicio" class="hover:text-azul-rey transition">INICIO</a>
-            <a href="#nosotros" class="hover:text-azul-rey transition">NOSOTROS</a>
-            <a href="#planes" class="hover:text-azul-rey transition">PLANES</a>
-            <a href="#test" class="hover:text-azul-rey transition">TEST VELOCIDAD</a>
+    <nav class="p-5 flex justify-between items-center bg-black text-white sticky top-0 z-50">
+        <h1 class="text-3xl font-black italic">SAGA<span class="text-azul-rey">NET</span></h1>
+        <div class="hidden md:flex space-x-8 font-bold text-xs tracking-widest uppercase">
+            <a href="#inicio" class="hover:text-azul-rey transition">Inicio</a>
+            <a href="#nosotros" class="hover:text-azul-rey transition">Nosotros</a>
+            <a href="#planes" class="hover:text-azul-rey transition">Planes</a>
+            <a href="#test" class="hover:text-azul-rey transition">Test</a>
         </div>
-        <a href="https://wa.me/527721179526" class="bg-azul-rey hover:bg-blue-700 text-white px-6 py-2 rounded-md font-bold transition">CONTRATAR</a>
+        <a href="https://wa.me/527721179526" class="bg-azul-rey hover:bg-blue-700 text-white px-6 py-2 rounded-full font-bold transition text-sm">CONTACTAR</a>
     </nav>
 
-    <header id="inicio" class="relative h-[85vh] flex items-center justify-center text-center bg-black text-white overflow-hidden">
-        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
-        <div class="relative z-10 px-5">
-            <h2 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight uppercase">CONECTAMOS TU MUNDO,<br><span class="text-azul-rey italic">IMPULSAMOS TU VIDA.</span></h2>
-            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto font-light">Llevamos el mejor internet a cada rincón de tu hogar con estabilidad total y velocidad real.</p>
-            <div class="flex flex-col md:flex-row gap-4 justify-center">
-                <a href="#planes" class="bg-azul-rey text-white text-lg px-10 py-4 rounded-lg font-bold hover:scale-105 transition shadow-lg shadow-blue-500/50">VER PLANES</a>
-                <a href="https://wa.me/527721179526" class="bg-white text-black text-lg px-10 py-4 rounded-lg font-bold hover:bg-gray-200 transition">SOPORTE TÉCNICO</a>
+    <header id="inicio" class="relative h-screen flex items-center justify-center text-center bg-black text-white">
+        <div class="absolute inset-0 opacity-50 bg-[url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+        <div class="relative z-10 px-5 max-w-5xl">
+            <h2 class="text-6xl md:text-8xl font-black mb-6 leading-none uppercase italic">Conectamos tu mundo,<br><span class="text-azul-rey">impulsamos tu vida.</span></h2>
+            <p class="text-xl md:text-2xl mb-10 opacity-80 font-light">Llevamos el mejor internet a tu hogar con estabilidad total y tecnología de vanguardia.</p>
+            <div class="flex flex-col md:flex-row gap-5 justify-center">
+                <a href="#planes" class="bg-azul-rey text-white px-12 py-5 rounded-full font-extrabold text-lg hover:bg-blue-700 transition-all shadow-xl shadow-blue-600/40">VER PLANES</a>
+                <a href="#test" class="bg-white text-black px-12 py-5 rounded-full font-extrabold text-lg hover:bg-gray-200 transition-all">PRUEBA TU VELOCIDAD</a>
             </div>
         </div>
     </header>
 
-    <section id="nosotros" class="py-20 bg-gray-50 px-5">
+    <section id="nosotros" class="py-24 bg-gray-50 px-5">
         <div class="max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row items-center gap-12">
-                <div class="md:w-1/2">
-                    <h2 class="text-4xl font-black text-black mb-6 uppercase">¿QUÉ ES <span class="text-azul-rey">SAGANET</span>?</h2>
-                    <p class="text-xl text-gray-700 leading-relaxed mb-6 italic border-l-4 border-azul-rey pl-6">
-                        "SAGANET es una empresa que brinda la mejor calidad en redes y lo último en tecnología, presta a nuestros clientes servicios de instalación de redes de acuerdo a sus necesidades generando grandes resultados."
-                    </p>
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black mb-4">IDENTIDAD <span class="text-azul-rey italic">SAGANET</span></h2>
+                <div class="w-24 h-2 bg-azul-rey mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-10 rounded-3xl shadow-xl card-hover transition-all">
+                    <i class="fas fa-network-wired text-4xl text-azul-rey mb-6"></i>
+                    <h3 class="text-2xl font-black mb-4 uppercase">¿Qué es Saganet?</h3>
+                    <p class="text-gray-600 leading-relaxed italic">"Brindamos la mejor calidad en redes y lo último en tecnología, con servicios de instalación de acuerdo a sus necesidades."</p>
                 </div>
-                <div class="md:w-1/2 grid grid-cols-1 gap-6">
-                    <div class="gradient-identidad p-8 rounded-2xl text-white shadow-xl">
-                        <h3 class="text-2xl font-bold mb-3 flex items-center"><i class="fas fa-bullseye mr-3"></i> MISIÓN</h3>
-                        <p class="opacity-90">Brindar soluciones de redes de superior tecnología, satisfaciendo las necesidades de nuestros clientes con altos estándares de responsabilidad y personal calificado.</p>
-                    </div>
-                    <div class="bg-black p-8 rounded-2xl text-white shadow-xl border-b-4 border-azul-rey">
-                        <h3 class="text-2xl font-bold mb-3 flex items-center"><i class="fas fa-eye mr-3 text-azul-rey"></i> VISIÓN</h3>
-                        <p class="opacity-90">Ser la empresa líder nacional en servicios de redes de alta calidad y la preferida en el sector empresarial.</p>
-                    </div>
+                <div class="bg-azul-rey p-10 rounded-3xl shadow-xl text-white card-hover transition-all">
+                    <i class="fas fa-rocket text-4xl mb-6"></i>
+                    <h3 class="text-2xl font-black mb-4 uppercase">Misión</h3>
+                    <p class="opacity-90 leading-relaxed font-light">Satisfacer las necesidades de nuestros clientes con soluciones de superior tecnología y altos estándares de responsabilidad profesional.</p>
+                </div>
+                <div class="bg-black p-10 rounded-3xl shadow-xl text-white card-hover transition-all">
+                    <i class="fas fa-eye text-4xl text-azul-rey mb-6"></i>
+                    <h3 class="text-2xl font-black mb-4 uppercase text-azul-rey">Visión</h3>
+                    <p class="opacity-90 leading-relaxed font-light">Ser la empresa líder nacional en servicios de redes de alta calidad y la preferida en el sector empresarial.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="planes" class="py-20 bg-white px-5">
+    <section id="planes" class="py-24 bg-white px-5">
         <div class="max-w-6xl mx-auto text-center mb-16">
-            <h2 class="text-4xl font-black text-black mb-4 uppercase italic">Nuestros Planes</h2>
-            <div class="h-1 w-24 bg-azul-rey mx-auto"></div>
+            <h2 class="text-5xl font-black uppercase">Planes de <span class="text-azul-rey">Alta Velocidad</span></h2>
         </div>
 
-        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 text-center hover:shadow-2xl transition">
-                <h3 class="font-bold text-gray-400 uppercase tracking-widest">Plan Básico</h3>
-                <div class="my-6">
-                    <span class="text-6xl font-black text-black">13</span>
-                    <span class="text-xl font-bold text-azul-rey uppercase">Mbps</span>
-                </div>
-                <ul class="text-left space-y-3 mb-8 text-gray-600 border-t pt-6">
-                    <li><i class="fas fa-check text-azul-rey mr-2"></i> Redes Sociales</li>
-                    <li><i class="fas fa-check text-azul-rey mr-2"></i> Navegación Web</li>
-                    <li><i class="fas fa-check text-azul-rey mr-2"></i> Ideal 1-2 Dispositivos</li>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="p-10 rounded-[3rem] border-2 border-gray-100 text-center hover:border-azul-rey transition group">
+                <h4 class="text-gray-400 font-bold uppercase tracking-widest text-sm mb-4">Hogar Inicial</h4>
+                <div class="text-7xl font-black mb-6 group-hover:text-azul-rey transition">13 <span class="text-xl">Mbps</span></div>
+                <ul class="text-left space-y-4 mb-10 text-gray-500 font-medium">
+                    <li><i class="fas fa-check-circle text-azul-rey mr-2"></i> Redes Sociales & Web</li>
+                    <li><i class="fas fa-check-circle text-azul-rey mr-2"></i> Streaming Calidad Base</li>
+                    <li><i class="fas fa-check-circle text-azul-rey mr-2"></i> Soporte Local</li>
                 </ul>
-                <a href="https://wa.me/527721179526?text=Me%20interesa%20el%20Plan%20Basico%20de%2013MB" class="block w-full border-2 border-black text-black py-3 rounded-lg font-bold hover:bg-black hover:text-white transition uppercase">Solicitar</a>
+                <a href="https://wa.me/527721179526?text=Quiero%20el%20Plan%20Basico%20de%2013MB" class="block w-full py-4 rounded-2xl bg-gray-100 font-bold hover:bg-black hover:text-white transition">CONTRATAR</a>
             </div>
 
-            <div class="bg-white rounded-2xl shadow-2xl border-2 border-azul-rey p-8 text-center transform scale-105 z-10 relative">
-                <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-azul-rey text-white px-4 py-1 rounded-full text-xs font-bold uppercase">Más Vendido</div>
-                <h3 class="font-bold text-azul-rey uppercase tracking-widest">Plan Plus</h3>
-                <div class="my-6">
-                    <span class="text-6xl font-black text-black">16</span>
-                    <span class="text-xl font-bold text-azul-rey uppercase">Mbps</span>
-                </div>
-                <ul class="text-left space-y-3 mb-8 text-gray-600 border-t pt-6">
-                    <li><i class="fas fa-check text-azul-rey mr-2"></i> Netflix HD y YouTube</li>
-                    <li><i class="fas fa-check text-azul-rey mr-2"></i> Clases Online / Zoom</li>
-                    <li><i class="fas fa-check text-azul-rey mr-2"></i> Estabilidad Superior</li>
+            <div class="p-10 rounded-[3rem] bg-black text-white text-center transform scale-110 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-5 right-5 bg-azul-rey text-xs font-black px-3 py-1 rounded-full uppercase italic">Top Ventas</div>
+                <h4 class="text-azul-rey font-bold uppercase tracking-widest text-sm mb-4 italic">Plan Plus</h4>
+                <div class="text-7xl font-black mb-6">16 <span class="text-xl text-azul-rey">Mbps</span></div>
+                <ul class="text-left space-y-4 mb-10 text-gray-300 font-medium">
+                    <li><i class="fas fa-star text-azul-rey mr-2"></i> Video Conferencias HD</li>
+                    <li><i class="fas fa-star text-azul-rey mr-2"></i> Netflix & YouTube 4K</li>
+                    <li><i class="fas fa-star text-azul-rey mr-2"></i> Home Office Estable</li>
                 </ul>
-                <a href="https://wa.me/527721179526?text=Me%20interesa%20el%20Plan%20Plus%20de%2016MB" class="block w-full bg-azul-rey text-white py-3 rounded-lg font-bold hover:bg-blue-800 transition uppercase shadow-lg">Contratar Ya</a>
+                <a href="https://wa.me/527721179526?text=Quiero%20el%20Plan%20Plus%20de%2016MB" class="block w-full py-4 rounded-2xl bg-azul-rey font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-600/40 uppercase">Contratar Ahora</a>
             </div>
 
-            <div class="bg-black rounded-2xl shadow-lg p-8 text-center text-white hover:shadow-2xl transition">
-                <h3 class="font-bold text-gray-400 uppercase tracking-widest">Plan Premium</h3>
-                <div class="my-6">
-                    <span class="text-6xl font-black text-white">20</span>
-                    <span class="text-xl font-bold text-azul-rey uppercase">Mbps</span>
-                </div>
-                <ul class="text-left space-y-3 mb-8 text-gray-400 border-t border-gray-800 pt-6">
-                    <li><i class="fas fa-bolt text-azul-rey mr-2"></i> Máxima Velocidad</li>
-                    <li><i class="fas fa-bolt text-azul-rey mr-2"></i> Home Office Profesional</li>
-                    <li><i class="fas fa-bolt text-azul-rey mr-2"></i> Gaming y Descargas</li>
+            <div class="p-10 rounded-[3rem] border-2 border-gray-100 text-center hover:border-azul-rey transition group">
+                <h4 class="text-gray-400 font-bold uppercase tracking-widest text-sm mb-4">Plan Premium</h4>
+                <div class="text-7xl font-black mb-6 group-hover:text-azul-rey transition">20 <span class="text-xl">Mbps</span></div>
+                <ul class="text-left space-y-4 mb-10 text-gray-500 font-medium">
+                    <li><i class="fas fa-bolt text-azul-rey mr-2"></i> Máximo Desempeño</li>
+                    <li><i class="fas fa-bolt text-azul-rey mr-2"></i> Múltiples Dispositivos</li>
+                    <li><i class="fas fa-bolt text-azul-rey mr-2"></i> Gaming & Descargas</li>
                 </ul>
-                <a href="https://wa.me/527721179526?text=Me%20interesa%20el%20Plan%20Premium%20de%2020MB" class="block w-full bg-white text-black py-3 rounded-lg font-bold hover:bg-gray-200 transition uppercase">Lo Quiero</a>
+                <a href="https://wa.me/527721179526?text=Quiero%20el%20Plan%20Premium%20de%2020MB" class="block w-full py-4 rounded-2xl bg-gray-100 font-bold hover:bg-black hover:text-white transition">CONTRATAR</a>
             </div>
         </div>
     </section>
 
-    <section id="test" class="py-20 bg-gray-900 text-white px-5">
+    <section id="test" class="py-24 bg-black text-white px-5">
         <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-3xl font-black mb-8 uppercase italic">¿Lento tu internet actual?</h2>
-            <div class="inline-block p-10 bg-black border-2 border-azul-rey rounded-full mb-8">
-                <i class="fas fa-tachometer-alt text-6xl text-azul-rey animate-pulse"></i>
+            <div class="flex justify-center items-center mb-10">
+                <span class="text-3xl font-black tracking-tighter">FAST TEST</span>
+                <span class="ml-3 px-2 py-1 bg-red-600 text-white text-[10px] font-black rounded uppercase">Speed Check</span>
             </div>
-            <p class="text-xl mb-10 opacity-70">Haz la prueba y cámbiate a la mejor conectividad de la región.</p>
-            <a href="https://fast.com/es/" target="_blank" class="bg-white text-black px-12 py-4 rounded-full font-black hover:bg-azul-rey hover:text-white transition-all text-lg shadow-xl uppercase tracking-tighter">
-                Iniciar Test de Velocidad
-            </a>
+            <h2 class="text-4xl md:text-6xl font-black mb-8 uppercase italic italic tracking-tighter">¿Recibes lo que <span class="text-azul-rey">pagas</span>?</h2>
+            
+            <div class="bg-zinc-900/50 p-12 rounded-[4rem] border border-zinc-800 shadow-2xl">
+                <i class="fas fa-tachometer-alt text-8xl text-azul-rey mb-8 opacity-20"></i>
+                <p class="text-gray-400 mb-10 text-lg">Mide tu velocidad real de descarga con nuestra herramienta oficial externa.</p>
+                <a href="https://fast.com" target="_blank" class="bg-white text-black px-16 py-6 rounded-full font-black text-3xl hover:bg-azul-rey hover:text-white transition-all shadow-xl shadow-white/5 active:scale-95 uppercase tracking-tighter">
+                    INICIAR <i class="fas fa-play text-sm ml-2"></i>
+                </a>
+            </div>
+            
+            <p class="mt-12 text-gray-500 uppercase text-xs tracking-[0.4em] font-bold">¿Internet lento? <a href="https://wa.me/527721179526" class="text-azul-rey underline">Cámbiate a SAGANET</a></p>
         </div>
     </section>
 
-    <footer class="py-12 bg-black text-white px-5 border-t border-gray-800">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left">
-            <div class="mb-8 md:mb-0">
-                <h2 class="text-3xl font-black italic uppercase">SAGA<span class="text-azul-rey">NET</span></h2>
-                <p class="text-gray-500 mt-2 italic text-sm">La mejor red de conectividad wifi de la región.</p>
+    <footer class="py-16 bg-white border-t-8 border-azul-rey px-5">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div>
+                <h2 class="text-4xl font-black italic">SAGA<span class="text-azul-rey">NET</span></h2>
+                <p class="text-gray-400 font-medium">La mejor red de conectividad wifi de la región.</p>
             </div>
-            <div class="space-y-2">
-                <p class="font-bold">Contacto Directo:</p>
-                <p class="text-azul-rey text-xl font-black">772 117 9526</p>
-                <div class="flex justify-center md:justify-start gap-4 text-2xl">
-                    <i class="fab fa-facebook hover:text-azul-rey pointer-cursor transition"></i>
-                    <i class="fab fa-whatsapp hover:text-green-500 pointer-cursor transition"></i>
-                </div>
+            <div class="text-center md:text-right">
+                <p class="font-black text-gray-400 uppercase text-xs tracking-widest mb-2">Contacto Directo</p>
+                <p class="text-4xl font-black text-black">772 117 9526</p>
             </div>
         </div>
-        <div class="text-center mt-12 pt-8 border-t border-gray-900 text-xs text-gray-600 uppercase tracking-widest">
-            © 2026 SAGANET - Todos los derechos reservados.
+        <div class="text-center mt-16 text-gray-400 text-[10px] uppercase font-bold tracking-[0.5em]">
+            © 2026 SAGANET - Conexión de Superior Tecnología
         </div>
     </footer>
 
-    <a href="https://wa.me/527721179526" class="fixed bottom-6 right-6 bg-[#25D366] text-white p-5 rounded-full shadow-2xl hover:scale-110 transition z-50">
+    <a href="https://wa.me/527721179526" class="fixed bottom-8 right-8 bg-[#25D366] text-white p-5 rounded-full shadow-2xl hover:scale-110 transition-all z-50">
         <i class="fab fa-whatsapp text-4xl"></i>
     </a>
 
